@@ -1,0 +1,125 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AgendaFácil - Agendamento Online</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="cabecalho">
+        <div class="logo">
+            <span>Agenda</span>Fácil
+        </div>
+
+        <nav>
+            <a href="#inicio">Início</a>
+            <a href="#agendamento">Agendar serviço</a>
+            <a href="#administracao">Área administrativa</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <section class="apresentacao" id="inicio">
+            <div>
+                <h1>Seus serviços, na hora certa!</h1>
+
+                <p>
+                    Organize seus compromissos e agende serviços
+                    de maneira simples, rápida e prática.
+                </p>
+
+                <a href="#agendamento" class="botao-principal">
+                    Fazer agendamento
+                </a>
+            </div>
+        </section>
+
+        <section class="area-agendamento" id="agendamento">
+
+            <h2>Agende seu serviço</h2>
+
+            <p>Preencha os dados abaixo para reservar seu horário.</p>
+
+            <form id="formAgendamento">
+
+                <label for="nome">Nome do cliente</label>
+                <input type="text" id="nome"
+                    placeholder="Digite seu nome" required>
+
+                <label for="telefone">Telefone / WhatsApp</label>
+                <input type="tel" id="telefone"
+                    placeholder="(00) 00000-0000" required>
+
+                <label for="servico">Tipo de serviço</label>
+                <select id="servico" required>
+                    <option value="">Selecione um serviço</option>
+                    <option value="Manutenção elétrica">Manutenção elétrica</option>
+                    <option value="Manutenção hidráulica">Manutenção hidráulica</option>
+                    <option value="Instalação">Instalação</option>
+                    <option value="Barbearia">Barbearia</option>
+                    <option value="Salão de beleza">Salão de beleza</option>
+                    <option value="Outros serviços">Outros serviços</option>
+                </select>
+
+                <label for="data">Data do atendimento</label>
+                <input type="date" id="data" required>
+
+                <label for="horario">Horário desejado</label>
+                <select id="horario" required>
+                    <option value="">Selecione um horário</option>
+                    <option value="08:00">08:00</option>
+                    <option value="09:00">09:00</option>
+                    <option value="10:00">10:00</option>
+                    <option value="11:00">11:00</option>
+                    <option value="13:00">13:00</option>
+                    <option value="14:00">14:00</option>
+                    <option value="15:00">15:00</option>
+                    <option value="16:00">16:00</option>
+                </select>
+
+                <label for="endereco">Endereço do atendimento</label>
+                <input type="text" id="endereco"
+                    placeholder="Rua, número e bairro">
+
+                <label for="descricao">Descrição do serviço</label>
+                <textarea id="descricao"
+                    placeholder="Descreva o serviço desejado"></textarea>
+
+                <button type="submit" class="botao-principal">
+                    Confirmar agendamento
+                </button>
+
+            </form>
+
+            <div id="mensagem"></div>
+
+        </section>
+
+        <section class="area-administrativa" id="administracao">
+
+            <h2>Área administrativa</h2>
+
+            <p>Consulte e gerencie os agendamentos realizados.</p>
+
+            <div id="listaAgendamentos">
+                <p>Nenhum agendamento cadastrado ainda.</p>
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>AgendaFácil © 2026 - Sistema de Agendamento Online</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

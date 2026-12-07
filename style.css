@@ -1,0 +1,217 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #f3f6fb;
+    color: #263247;
+}
+
+.cabecalho {
+    background: #142b4a;
+    color: white;
+    padding: 20px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.logo {
+    font-size: 27px;
+    font-weight: bold;
+}
+
+.logo span {
+    color: #53b5f5;
+}
+
+nav {
+    display: flex;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: #53b5f5;
+}
+
+.apresentacao {
+    min-height: 320px;
+    background: linear-gradient(120deg, #142b4a, #2367a5);
+    color: white;
+    display: flex;
+    align-items: center;
+    padding: 60px 10%;
+}
+
+.apresentacao h1 {
+    font-size: 38px;
+    margin-bottom: 18px;
+}
+
+.apresentacao p {
+    font-size: 17px;
+    margin-bottom: 30px;
+    max-width: 550px;
+    line-height: 1.6;
+}
+
+.botao-principal {
+    display: inline-block;
+    background: #1685d5;
+    color: white;
+    border: none;
+    padding: 14px 22px;
+    border-radius: 7px;
+    font-size: 15px;
+    font-weight: bold;
+    text-decoration: none;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.botao-principal:hover {
+    background: #0869b2;
+}
+
+.area-agendamento,
+.area-administrativa {
+    background: white;
+    max-width: 750px;
+    margin: 40px auto;
+    padding: 35px;
+    border-radius: 12px;
+    box-shadow: 0 4px 18px rgba(0,0,0,0.07);
+}
+
+h2 {
+    color: #142b4a;
+    margin-bottom: 12px;
+    font-size: 25px;
+}
+
+.area-agendamento > p,
+.area-administrativa > p {
+    color: #68778c;
+    margin-bottom: 25px;
+    line-height: 1.5;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+}
+
+label {
+    margin: 15px 0 7px;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+input,
+select,
+textarea {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #d4dce7;
+    border-radius: 6px;
+    font-size: 15px;
+    background: #fff;
+    color: #263247;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    outline: none;
+    border-color: #1685d5;
+    box-shadow: 0 0 0 2px rgba(22,133,213,0.12);
+}
+
+textarea {
+    min-height: 100px;
+    resize: vertical;
+}
+
+form button {
+    margin-top: 25px;
+}
+
+#mensagem {
+    margin-top: 18px;
+    font-weight: bold;
+}
+
+#listaAgendamentos {
+    margin-top: 20px;
+}
+
+.agendamento-card {
+    background: #f3f6fb;
+    border-left: 4px solid #1685d5;
+    padding: 18px;
+    border-radius: 7px;
+    margin-bottom: 15px;
+    line-height: 1.8;
+}
+
+.botao-cancelar {
+    background: #dc3545;
+    color: white;
+    border: none;
+    padding: 9px 14px;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+footer {
+    background: #142b4a;
+    color: white;
+    text-align: center;
+    padding: 22px;
+    margin-top: 50px;
+    font-size: 14px;
+}
+
+@media (max-width: 650px) {
+    .cabecalho {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    nav {
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .apresentacao {
+        padding: 50px 7%;
+    }
+
+    .apresentacao h1 {
+        font-size: 29px;
+    }
+
+    .area-agendamento,
+    .area-administrativa {
+        margin: 25px 15px;
+        padding: 22px;
+    }
+}
